@@ -14,7 +14,7 @@
 - Respond
 - Recover
 
-The 6 different sections detail the security incident clearly and was based off a DDoS attack on my system's infrastructure. This was an imaginary scenario but was used for the purpose of creating an incident report that is realistic to what can happen to a business.
+The 6 different sections detail the security incident clearly and were based on a DDoS attack on my system's infrastructure. This was an imaginary scenario but was used for the purpose of creating an incident report that is true to what can happen to a business.
 
 </b>
 
